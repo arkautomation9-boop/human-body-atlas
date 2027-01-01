@@ -4,7 +4,7 @@ Interactive 3D human anatomy in the browser: 2,831 separate parts, each with an 
 
 ## Open it
 
-Double-click `start.command` (needs Python 3). Or run a web server in the `web` folder and open it. Opening `index.html` directly does not work, because browsers block local data files.
+Double-click `start.command` on a Mac or `start.bat` on Windows. Both need Python 3 (python.org). If you downloaded a ZIP, extract it first. Or run a web server in the `web` folder and open it. Opening `index.html` directly does not work, because browsers block local data files.
 
 The app needs no internet connection. To put it on a website, upload the contents of `web`.
 

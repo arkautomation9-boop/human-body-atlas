@@ -1,0 +1,3 @@
+# Keep the Windows line endings of start.bat and the Mac ones of start.command everywhere
+*.bat -text
+*.command text eol=lf
