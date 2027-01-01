@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Human body atlas</title>
+<meta name="claude:search" content="An interactive 3D atlas of the human body with about 2,800 separate parts: skin, muscles, bones, organs, blood vessels, nerves and lymph nodes. Click any part to read what it does, peel the body back layer by layer, search by name and see everything beneath a point. A white panel layout over a deep surgical green scene. Also called an anatomy viewer or 3D anatomy model.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23214c45'/%3E%3Ccircle cx='16' cy='8' r='4' fill='%23fff'/%3E%3Cpath d='M9 15h14M16 13v8m0 0-5 7m5-7 5 7' stroke='%23fff' stroke-width='3' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+<canvas id="scene" aria-label="3D model of the human body. Drag to turn it, scroll to zoom, click a part to read about it."></canvas>
+<svg id="leader" aria-hidden="true"><line></line><circle r="4"></circle></svg>
+<div id="tag" aria-hidden="true"></div>
+<div id="tip" aria-hidden="true"></div>
+
+<aside id="left" aria-label="Search and layers">
+  <h1>Human body atlas</h1>
+  <div id="find">
+    <input id="q" type="search" placeholder="Search, e.g. heart or kneecap" aria-label="Search body parts" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="hits">
+    <ul id="hits" role="listbox" hidden></ul>
+  </div>
+  <div id="layers" role="group" aria-label="Body systems"></div>
+  <div id="opts">
+    <label><input type="checkbox" id="outline" checked> Show body outline</label>
+    <label><input type="checkbox" id="fade" checked> Fade other parts when one is selected</label>
+  </div>
+</aside>
+
+<section id="info" aria-live="polite" aria-label="Explanation"></section>
+
+<div id="bar" role="group" aria-label="View controls">
+  <div class="slide"><label for="peel">Peel layers</label><input id="peel" type="range" min="0" max="300" value="50"><div class="ticks" aria-hidden="true"><span>Skin</span><span>Muscles</span><span>Bones</span><span>Organs</span></div></div>
+  <div class="slide small"><label for="apart">Pull apart</label><input id="apart" type="range" min="0" max="100" value="0"></div>
+  <div class="btns">
+    <button data-v="front">Front</button><button data-v="back">Back</button><button data-v="side">Side</button><button id="reset">Reset</button>
+  </div>
+</div>
+
+<div id="load" role="status"><b>Human body atlas</b><span id="loadt">Loading the body</span><progress id="loadp" max="1" value="0"></progress></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

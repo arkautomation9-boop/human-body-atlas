@@ -1,0 +1,189 @@
+# pattern (matched from the start of the name)|what it does|good to know
+Skin$|Keeps germs and water where they belong, controls body temperature and senses touch, heat and pain.|It is the body's largest organ: about 1.5 to 2 square metres in an adult.
+Hair$|Shields the scalp from sun and cold and helps sense light touch.|Scalp hair grows about 1 cm a month.
+Nails$|Protect the fingertips and toes and make it easier to pick up small things.|Changes in nail shape or colour can be a sign of illness elsewhere in the body.
+Left ventricle$|Pumps oxygen-rich blood into the aorta and round the whole body.|It has the thickest wall of the four chambers because it pumps against the highest pressure.
+Right ventricle$|Pumps used blood to the lungs to collect oxygen.|Its wall is about a third as thick as the left ventricle's.
+Left atrium$|Collects oxygen-rich blood from the lungs and passes it to the left ventricle.|In atrial fibrillation, clots can form here and cause a stroke.
+Right atrium$|Collects used blood from the body and passes it to the right ventricle.|The heart's natural pacemaker, the sinoatrial node, sits in its wall.
+.*(leaflet of (right|left) atrioventricular valve)|Snaps shut when the ventricle squeezes, so blood cannot flow back into the atrium.|The closing of these valves makes the first heart sound, the "lub".
+.*(semilunar leaflet of pulmonary|coronary leaflet)|Closes after each beat, so blood cannot fall back into the heart.|The closing of these valves makes the second heart sound, the "dub".
+.*papillary muscle|Pulls on fine cords that stop the heart valve turning inside out.|Damage after a heart attack can make the valve leak suddenly.
+.*(coronary artery|interventricular artery|Circumflex artery of heart)|Feeds the heart muscle itself with oxygen.|A blockage here causes a heart attack.
+(Ascending aorta|Aortic arch|Descending thoracic aorta|Thoracic aorta|Abdominal aorta)|The main artery: carries oxygen-rich blood from the heart to the body.|A weakened, bulging section is called an aneurysm.
+.*common carotid artery|Carries blood up the neck to the head.|This is the pulse you can feel beside the windpipe.
+Internal carotid artery|Carries most of the blood that reaches the front of the brain.|Narrowing here raises the risk of stroke.
+External carotid artery|Carries blood to the face, scalp and neck.|Its branches supply the tongue, jaw and thyroid.
+Vertebral artery|Carries blood through the neck bones to the back of the brain.|The two vertebral arteries join to form the basilar artery.
+Basilar artery|Supplies the brainstem and cerebellum.|A blockage here is a medical emergency.
+Middle cerebral artery|Supplies the side of the brain, including speech and arm and face movement.|It is the artery most often blocked in a stroke.
+Brachial artery|Carries blood down the upper arm.|This is the artery used when blood pressure is measured at the elbow.
+Radial artery|Carries blood down the thumb side of the forearm.|This is the pulse you feel at the wrist.
+Femoral artery|Carries blood to the thigh and leg.|Its pulse can be felt in the groin, and doctors often use it to reach the heart with a catheter.
+Popliteal artery|Carries blood behind the knee to the lower leg.|It can be damaged when the knee is dislocated.
+(Dorsalis pedis|Posterior tibial) artery|Carries blood to the foot.|Its pulse is checked at the foot or ankle when circulation is in doubt.
+Pulmonary trunk|Carries used blood from the heart to the lungs.|The pulmonary arteries are the only adult arteries that carry blood low in oxygen.
+(Left|Right) pulmonary artery|Carries used blood to the lung to pick up oxygen.|A clot stuck here is a pulmonary embolism, which is an emergency.
+(.* )?renal artery|Carries blood to the kidney for filtering.|The two kidneys receive about a fifth of the blood the heart pumps.
+Marginal artery|Runs along the inner edge of the colon and links the arteries that supply it.|This link can keep the colon alive if one of its main arteries is blocked.
+Coeliac trunk|Supplies the stomach, liver, spleen and pancreas.|It splits into three branches: left gastric, splenic and common hepatic.
+Superior mesenteric artery|Supplies the small intestine and the first half of the colon.|Blocked flow causes severe belly pain and needs urgent care.
+Superior vena cava|Returns used blood from the head, arms and chest to the heart.|Together with the inferior vena cava it fills the right atrium.
+Inferior vena cava|Returns used blood from the belly and legs to the heart.|It is the widest vein in the body.
+Hepatic portal vein|Carries nutrient-rich blood from the gut to the liver.|Raised pressure here, often from liver scarring, is called portal hypertension.
+(Great|Long) saphenous vein|Returns blood from the inner side of the foot and leg.|It is the longest vein in the body and is often used for heart bypass grafts.
+Internal jugular vein|Drains blood from the brain and face.|Its pulsing helps doctors estimate the pressure in the heart.
+Median cubital vein|Links the veins at the front of the elbow.|It is the usual vein for taking blood samples.
+Femoral vein|Returns blood from the leg.|Clots in deep leg veins (DVT) can travel to the lungs.
+Liver$|Processes nutrients, makes bile and proteins, stores energy and breaks down alcohol and medicines.|It can regrow after part of it is removed.
+.*segment of liver|One of eight liver segments, each with its own blood supply and bile drainage.|Because segments are self-contained, surgeons can remove one and leave the rest working.
+Gallbladder|Stores and concentrates bile, then releases it to help digest fat.|Hard deposits in it are gallstones, which can cause pain under the right ribs.
+Stomach|Churns food with acid and enzymes to start digesting protein.|Ulcers here are often caused by the bacterium Helicobacter pylori or by painkillers such as ibuprofen.
+Duodenum|The first part of the small intestine, where bile and pancreatic juice mix with food.|It is about 25 cm long.
+Jejunum|Absorbs sugars, amino acids and fats from digested food.|Tiny folds called villi give the small intestine a huge surface for absorption.
+(Ascending|Transverse|Descending|Sigmoid) colon|Absorbs water and salts and turns what is left into stool.|Screening for bowel cancer looks for growths (polyps) in the colon.
+Vermiform appendix|A small pouch off the large intestine that holds immune tissue and gut bacteria.|Inflammation is appendicitis, usually felt at the lower right of the belly.
+Oesophagus|Pushes swallowed food from the throat to the stomach in waves.|Stomach acid rising into it causes heartburn.
+Pancreas$|Makes digestive juice, and the hormones insulin and glucagon that control blood sugar.|In type 1 diabetes its insulin-making cells are destroyed.
+Pancreatic duct|Carries digestive juice from the pancreas to the duodenum.|It usually joins the bile duct just before the duodenum.
+Bile duct|Carries bile from the liver and gallbladder to the duodenum.|If it is blocked, the skin turns yellow (jaundice).
+Spleen|Filters old red blood cells and helps fight infection.|It can rupture after a hard blow to the left ribs.
+Kidney$|Filters the blood, removes waste as urine, and balances water, salts and blood pressure.|The right kidney usually sits slightly lower than the left because of the liver.
+Renal pelvis|Collects urine from the kidney and funnels it into the ureter.|Kidney stones often form here.
+Ureter$|Squeezes urine from the kidney down to the bladder.|A stone passing through it causes intense pain in waves.
+Urinary bladder|Stores urine until it is convenient to pass it.|It holds about 400 to 600 ml in an adult.
+Urethra|Carries urine out of the body; in males it also carries semen.|It is much longer in males than in females.
+Suprarenal gland|Makes adrenaline for emergencies, and cortisol and aldosterone for stress, metabolism and salt balance.|Too little hormone causes Addison's disease.
+Prostate|Adds fluid that nourishes sperm.|It commonly enlarges with age and can slow the flow of urine.
+Testis|Makes sperm and the hormone testosterone.|A new lump should always be checked by a doctor.
+Epididymis|Stores sperm while they mature.|It is a single tightly coiled tube, several metres long.
+Ductus deferens|Carries sperm from the epididymis towards the urethra.|This is the tube that is cut in a vasectomy.
+Seminal gland|Makes much of the fluid in semen.|Its duct joins the ductus deferens to form the ejaculatory duct.
+(Corpus (cavernosum|spongiosum)|Glans penis)|Erectile tissue and related structures of the penis.|Erection happens when its spaces fill with blood.
+Thyroid gland|Makes hormones that set how fast the body uses energy.|An overactive thyroid causes weight loss and a fast heartbeat; an underactive one causes tiredness and weight gain.
+.*parathyroid gland|Controls the level of calcium in the blood.|There are usually four, each about the size of a grain of rice.
+Pineal gland|Releases melatonin, which helps set the sleep cycle.|It is most active in the dark.
+Adenohypophysis|The front of the pituitary gland: releases hormones for growth, the thyroid, the adrenal glands and reproduction.|The pituitary is often called the master gland.
+Neurohypophysis|The back of the pituitary gland: releases oxytocin and the water-saving hormone vasopressin.|Too little vasopressin causes great thirst and large amounts of urine.
+.*(lobe of (left|right) lung)|Moves oxygen from the air into the blood and carbon dioxide out.|The right lung has three lobes. The left has two, leaving room for the heart.
+Trachea|The windpipe: carries air between the throat and the lungs.|C-shaped rings of cartilage keep it open.
+.*(bronchus)|Carries air to and from one part of the lung.|In asthma the walls of the airways swell and tighten.
+Pleura|A thin double lining that lets the lungs slide smoothly as you breathe.|Air trapped between its layers can collapse a lung (pneumothorax).
+Epiglottis|Folds over the windpipe when you swallow so food goes the right way.|Severe swelling can block the airway.
+Tongue|Moves food, shapes speech and carries most of the taste buds.|The idea that each taste has its own zone is a myth: all areas sense all tastes.
+(Nasopharynx|Oropharynx|Laryngopharynx)|Part of the throat, the passage shared by air and food.|Muscles in its wall squeeze food down when you swallow.
+(Parotid|Submandibular|Sublingual) gland|Makes saliva, which moistens food and starts to digest starch.|Mumps makes the parotid glands swell.
+Greater omentum|A fatty apron over the intestines that helps wall off infection.|Surgeons call it the "policeman of the abdomen".
+.*(thymus)|Trains young T cells to tell the body's own cells from invaders.|It is largest in childhood and shrinks after puberty.
+Palatine tonsil|Samples germs entering through the mouth and helps build immunity.|Inflammation is tonsillitis.
+Frontal bone|Forms the forehead and the roof of the eye sockets.|It starts as two halves that usually fuse in early childhood.
+Parietal bone|Forms the top and side of the skull.|The two meet along the sagittal suture.
+Temporal bone|Protects the side of the brain and houses the organs of hearing and balance.|It contains the three smallest bones in the body.
+Occipital bone|Forms the back and base of the skull.|The spinal cord passes through its large opening, the foramen magnum.
+Sphenoid bone|A butterfly-shaped bone that locks the base of the skull together.|The pituitary gland sits in a hollow on top of it.
+Mandible|The lower jaw: holds the lower teeth and moves for chewing and speech.|It is the strongest bone in the face.
+Maxilla|The upper jaw: holds the upper teeth and forms part of the eye socket and palate.|If its halves do not join before birth, a cleft palate results.
+(Malleus|Incus|Stapes)|One of three tiny bones that pass sound from the eardrum to the inner ear.|The stapes is the smallest bone in the body, about 3 mm long.
+Hyoid bone|Anchors the tongue and the muscles used for swallowing.|It does not touch any other bone.
+Clavicle|The collarbone: holds the shoulder away from the chest.|It is one of the most commonly broken bones.
+Scapula|The shoulder blade: forms the shoulder socket and anchors the arm muscles.|Seventeen muscles attach to it.
+Humerus|The upper arm bone, from shoulder to elbow.|The "funny bone" is really the ulnar nerve running behind it.
+Radius|The forearm bone on the thumb side. It rolls over the ulna to turn the palm.|A fall on an outstretched hand often breaks its lower end.
+Ulna$|The forearm bone on the little-finger side. It forms the hinge of the elbow.|Its upper end is the bony point of the elbow.
+Scaphoid bone|A wrist bone at the base of the thumb.|It heals slowly after a fracture because its blood supply is limited.
+(Lunate|Triquetrum|Pisiform|Trapezium|Trapezoid|Capitate|Hamate) bone|One of eight small wrist bones that glide together to make the wrist flexible.|They are arranged in two rows of four.
+.*metacarpal bone|One of five bones that form the palm.|The knuckles are the heads of these bones.
+.*phalanx of .* hand|A finger bone: the thumb has two and each finger has three.|There are 14 in each hand.
+.*phalanx of .* foot|A toe bone: the big toe has two and the others usually have three.|There are usually 14 in each foot.
+Hip bone|Passes body weight from the spine to the legs and protects the pelvic organs.|It is three bones (ilium, ischium and pubis) that fuse in the teens.
+Femur|The thigh bone: carries the body's weight from hip to knee.|It is the longest and strongest bone in the body.
+Patella|The kneecap: protects the knee and gives the thigh muscles better leverage.|It is the largest bone that forms inside a tendon.
+Tibia$|The shin bone: carries most of the weight in the lower leg.|Its inner surface lies just under the skin, so knocks hurt.
+Fibula|The thin outer bone of the lower leg, for muscle attachment and ankle stability.|Its lower end is the bump on the outside of the ankle.
+Calcaneus|The heel bone: takes the first impact of each step.|It is the largest bone in the foot.
+Talus|Links the leg to the foot at the ankle.|No muscles attach to it.
+(Navicular|Cuboid|.*cuneiform) bone|One of the midfoot bones that form the arches of the foot.|The arches act like springs when you walk.
+.*metatarsal bone|One of five long bones behind the toes that bear weight when you push off.|Runners and hikers can get stress fractures here.
+Sesamoid bones|Small bones inside a tendon that reduce friction.|The pair under the big toe takes high loads in walking.
+(Manubrium|Body of sternum|Xiphoid)|Part of the breastbone, which protects the heart and anchors the ribs.|Chest compressions in CPR are given on the lower half of the breastbone.
+(First|Second|Third|Fourth|Fifth|Sixth|Seventh) rib|Protects the heart and lungs and moves with each breath.|It is one of the "true" ribs, joined to the breastbone by its own cartilage.
+(Eighth|Ninth|Tenth) rib|Protects the lungs and upper belly organs and moves with each breath.|It is a "false" rib, joined to the breastbone only through the cartilage above it.
+(Eleventh|Twelfth) rib|Protects the kidneys and gives attachment to muscles.|It is a "floating" rib, with no link to the breastbone.
+Costal cartilage|Joins a rib to the breastbone and lets the chest spring open and closed.|It often hardens with age.
+Atlas|The first neck bone: holds up the skull and lets you nod.|It is the only vertebra without a body.
+Axis|The second neck bone: its peg lets the head turn from side to side.|About half of neck rotation happens here.
+Vertebra C|A neck vertebra: supports the head and protects the spinal cord.|Almost all mammals, even giraffes, have seven.
+Vertebra T|A chest vertebra: carries a pair of ribs and protects the spinal cord.|There are twelve.
+Vertebra L|A lower back vertebra: carries most of the weight of the upper body.|These are the largest vertebrae, and there are five.
+Sacrum|Joins the spine to the pelvis.|It is five vertebrae fused into one.
+Coccyx|The tailbone: an anchor for pelvic floor muscles and ligaments.|It is a remnant of a tail.
+(Upper|Lower) .*incisor|A front tooth, for biting and cutting.|It usually has one root.
+(Upper|Lower) canine|A pointed tooth, for gripping and tearing.|It has the longest root of any tooth.
+(Upper|Lower) .*premolar|A tooth with two cusps, for crushing.|There are no premolars in the first (milk) set of teeth.
+(Upper|Lower) .*molar|A broad back tooth, for grinding food.|Wisdom teeth are the third molars. This model does not include them.
+Thyroid cartilage|Shields the vocal folds at the front of the neck.|Its front ridge is the Adam's apple.
+Cricoid cartilage|A complete ring that supports the voice box above the windpipe.|It is the only full ring of cartilage in the airway.
+Intervertebral disc|Cushions the vertebrae and lets the spine bend.|We are slightly shorter in the evening because discs lose water during the day.
+Nucleus pulposus|The soft centre of a spinal disc that spreads the load.|In a slipped disc, this material pushes out and can press on a nerve.
+Anterior cruciate ligament|Stops the shin bone sliding forwards under the thigh bone.|ACL tears are common in sports with sudden turns.
+Posterior cruciate ligament|Stops the shin bone sliding backwards.|It is often hurt when a bent knee hits a car dashboard.
+(Medial|Lateral) meniscus|A C-shaped pad that cushions and steadies the knee.|Twisting on a bent knee can tear it.
+Calcaneal tendon|The Achilles tendon: joins the calf muscles to the heel.|It is the thickest and strongest tendon in the body.
+Iliotibial tract|A strong band down the outer thigh that steadies the hip and knee.|Runners often get pain where it crosses the knee.
+Plantar aponeurosis|Supports the arch of the foot.|Irritation at the heel is plantar fasciitis.
+Precentral gyrus|The main movement area: sends commands to muscles on the opposite side of the body.|The hands and face take up more of it than the whole trunk.
+Postcentral gyrus|The main touch area: receives feeling from the opposite side of the body.|It is laid out like a map of the body.
+(Opercular|Triangular) part of inferior frontal gyrus|On the left side, part of Broca's area, which helps produce speech.|Damage makes speech slow and effortful.
+Superior temporal gyrus|Processes sound. On the left, its back part includes Wernicke's area for understanding language.|Damage there makes speech fluent but hard to follow.
+Transverse temporal gyri|The main hearing area of the brain.|It is arranged by pitch, like a keyboard.
+(Calcarine sulcus|Cuneus|Occipital pole|Lingual gyrus)|Part of the visual area, which receives signals from the eyes.|Damage here can cause blindness although the eyes are healthy.
+Corpus callosum|Connects the left and right halves of the brain.|It holds about 200 million nerve fibres.
+Hippocampus|Forms new memories and helps you find your way.|It is among the first areas affected in Alzheimer's disease.
+Amygdaloid body|Processes fear and other strong emotions.|The name comes from the Greek for almond, after its shape.
+Thalamus|Relays almost all senses to the cortex.|Smell is the exception: it reaches the cortex without passing through here first.
+Hypothalamus|Controls hunger, thirst, temperature, sleep and the pituitary gland.|It weighs only about 4 grams.
+(Caudate nucleus|Putamen|Globus pallidus|Lentiform nucleus)|Part of the basal ganglia, which start and smooth movements.|These circuits are disturbed in Parkinson's and Huntington's diseases.
+Midbrain|Controls eye movement and links the brain to the brainstem.|Loss of its dopamine cells causes Parkinson's disease.
+Pons|Links the brain with the cerebellum and helps control breathing and sleep.|Its name is Latin for bridge.
+Medulla oblongata|Controls breathing, heartbeat and blood pressure.|Most movement nerves cross sides here, so the left brain moves the right body.
+(Fourth ventricle|Lateral ventricle|Third ventricle|Central canal|Aqueduct of midbrain)|A space filled with cerebrospinal fluid, which cushions and cleans the brain and spinal cord.|If the fluid cannot drain, pressure builds up (hydrocephalus).
+Choroid plexus|Makes the clear fluid that bathes the brain.|It makes about half a litre a day.
+Olfactory nerve|Carries the sense of smell.|It is the first cranial nerve (I).
+Optic (nerve|chiasm|tract)|Carries vision from the eye to the brain.|Half the fibres cross at the chiasm, so each side of the brain sees the opposite side of the world.
+Oculomotor nerve|Moves most of the eye muscles, lifts the eyelid and narrows the pupil.|It is the third cranial nerve (III).
+Trochlear nerve|Moves the superior oblique muscle of the eye.|It is the thinnest cranial nerve (IV).
+Trigeminal nerve|Carries feeling from the face and controls the chewing muscles.|It is the fifth cranial nerve (V), with three branches.
+Abducens nerve|Turns the eye outwards.|It is the sixth cranial nerve (VI).
+Facial nerve|Controls facial expression and carries taste from the front of the tongue.|Sudden weakness on one side of the face can be Bell's palsy, or a stroke, so it needs prompt medical help.
+(Vestibulocochlear|Cochlear|Vestibular) nerve|Carries hearing and balance signals from the inner ear.|The vestibulocochlear nerve is the eighth cranial nerve (VIII).
+Glossopharyngeal nerve|Carries taste from the back of the tongue and helps you swallow.|It is the ninth cranial nerve (IX).
+Vagus nerve|Slows the heart and controls digestion, and supplies the voice box.|Its name means "wandering": it runs from the brainstem to the belly (X).
+Accessory nerve|Moves the trapezius and sternocleidomastoid muscles.|It is the eleventh cranial nerve (XI).
+Hypoglossal nerve|Moves the tongue.|If one side is damaged, the tongue points to that side (XII).
+Median nerve|Bends the wrist and fingers, moves the thumb and feels the thumb side of the palm.|Pressure on it at the wrist is carpal tunnel syndrome.
+Ulnar nerve|Controls most small hand muscles and feels the little finger.|This is the nerve you hit when you bump your "funny bone".
+Radial nerve|Straightens the elbow, wrist and fingers.|Damage causes wrist drop.
+Axillary nerve|Moves the deltoid and feels the outer shoulder.|It can be injured when the shoulder dislocates.
+Musculocutaneous nerve|Bends the elbow and feels the outer forearm.|It supplies the biceps and brachialis.
+Sciatic nerve|Supplies the back of the thigh and everything below the knee.|It is the thickest nerve in the body. Pressure on its roots causes sciatica.
+Femoral nerve|Straightens the knee and feels the front of the thigh.|The knee-jerk test checks this nerve.
+Tibial nerve|Moves the calf and sole and feels the sole of the foot.|It is a branch of the sciatic nerve.
+(Common|Deep) fibular nerve|Lifts the foot and toes.|It is easily injured where it wraps around the top of the fibula, causing foot drop.
+Obturator nerve|Moves the inner thigh muscles.|It can cause pain felt at the knee when the problem is in the hip.
+Pudendal nerve|Supplies the pelvic floor and genitals and controls continence.|It is numbed for some procedures in childbirth.
+Long thoracic nerve|Supplies the serratus anterior muscle.|If damaged, the shoulder blade sticks out like a wing.
+Cauda equina|The bundle of nerve roots below the end of the spinal cord.|The name means "horse's tail". Sudden pressure on it is an emergency.
+(.*sympathetic|Sympathetic) (trunk|nerves)|Part of the "fight or flight" system: speeds the heart and widens the airways.|It runs as a chain on each side of the spine.
+Intercostal nerves|Supply the muscles between the ribs and feel the chest wall.|Shingles often follows the path of one of these nerves.
+.*(brachial plexus)|Part of the nerve network that supplies the whole arm.|It is formed by spinal nerves C5 to T1.
+Cornea|The clear front window of the eye, which does most of the focusing.|It has no blood vessels.
+Lens|Changes shape to focus on near and far things.|A cloudy lens is a cataract.
+Iris|The coloured ring that controls how much light enters the eye.|Its pattern is different in every eye.
+Retina|The light-sensing layer at the back of the eye.|It has about 120 million rods and 6 million cones.
+Sclera|The tough white wall of the eye.|The eye muscles attach to it.
+Vitreous body|The clear gel that fills the eye and holds its shape.|Small clumps in it are seen as floaters.
+Tympanic membrane|The eardrum: turns sound waves into vibrations.|It is about 1 cm across.
+Cochlea|The spiral organ of hearing: turns vibration into nerve signals.|High notes are sensed at its base and low notes at its tip.
+Vestibule|Part of the inner ear that senses gravity and straight-line movement.|It works with the semicircular canals for balance.
+Auditory tube|Links the middle ear to the throat and evens out the pressure.|It is what opens when your ears pop.
+Lacrimal gland|Makes tears that keep the eye clean and moist.|Tears drain into the nose, which is why it runs when you cry.

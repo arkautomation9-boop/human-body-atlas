@@ -1,0 +1,233 @@
+# name|origin|insertion|nerve|action
+Frontalis muscle|Epicranial aponeurosis (scalp)|Skin of the eyebrows|Facial nerve (VII)|Raises the eyebrows and wrinkles the forehead
+Occipitalis muscle|Back of the skull|Epicranial aponeurosis|Facial nerve (VII)|Pulls the scalp backwards
+Temporalis muscle|Side of the skull (temporal fossa)|Coronoid process of the mandible|Mandibular nerve (V3)|Closes the jaw and pulls it back
+Superficial part of masseter|Zygomatic arch|Angle and ramus of the mandible|Mandibular nerve (V3)|Closes the jaw powerfully for chewing
+Deep part of masseter|Zygomatic arch|Ramus of the mandible|Mandibular nerve (V3)|Closes the jaw powerfully for chewing
+Medial pterygoid muscle|Inner surface of the lateral pterygoid plate|Inner angle of the mandible|Mandibular nerve (V3)|Closes the jaw and moves it side to side
+Superior head of lateral pterygoid muscle|Greater wing of the sphenoid|Jaw joint disc and neck of the mandible|Mandibular nerve (V3)|Steadies the jaw joint and pulls the jaw forwards
+Inferior head of lateral pterygoid muscle|Lateral pterygoid plate|Neck of the mandible|Mandibular nerve (V3)|Opens the jaw and pulls it forwards
+Orbital part of orbicularis oculi|Inner rim of the eye socket|Skin around the eye|Facial nerve (VII)|Screws the eye tightly shut
+Palpebral part of orbicularis oculi|Ligament at the inner corner of the eye|Outer corner of the eyelids|Facial nerve (VII)|Blinks and gently closes the eye
+Orbicularis oris muscle|Maxilla, mandible and nearby face muscles|Skin and lining of the lips|Facial nerve (VII)|Closes and purses the lips
+Bucinator|Maxilla and mandible beside the molars|Corner of the mouth|Facial nerve (VII)|Presses the cheek against the teeth, used in chewing and blowing
+Zygomaticus major muscle|Zygomatic (cheek) bone|Corner of the mouth|Facial nerve (VII)|Lifts the corners of the mouth into a smile
+Zygomaticus minor muscle|Zygomatic (cheek) bone|Upper lip|Facial nerve (VII)|Lifts the upper lip
+Levator labii superioris|Maxilla below the eye socket|Upper lip|Facial nerve (VII)|Lifts the upper lip
+Levator nasolabialis|Maxilla beside the nose|Nostril and upper lip|Facial nerve (VII)|Flares the nostril and lifts the lip, as in a snarl
+Levator anguli oris|Maxilla below the infra-orbital foramen|Corner of the mouth|Facial nerve (VII)|Lifts the corner of the mouth
+Depressor anguli oris|Lower border of the mandible|Corner of the mouth|Facial nerve (VII)|Pulls the corner of the mouth down, as in a frown
+Depressor labii inferioris|Mandible|Lower lip|Facial nerve (VII)|Pulls the lower lip down
+Mentalis muscle|Front of the mandible|Skin of the chin|Facial nerve (VII)|Pushes up the lower lip and wrinkles the chin
+Risorius muscle|Fascia over the masseter|Corner of the mouth|Facial nerve (VII)|Draws the corner of the mouth sideways
+Nasalis muscle|Maxilla|Bridge and wing of the nose|Facial nerve (VII)|Narrows and flares the nostrils
+Procerus muscle|Nasal bone|Skin between the eyebrows|Facial nerve (VII)|Pulls the brows down and wrinkles the top of the nose
+Corrugator supercilii|Inner end of the brow ridge|Skin of the eyebrow|Facial nerve (VII)|Draws the eyebrows together, as in frowning
+Platysma|Fascia of the upper chest and shoulder|Mandible and lower face|Facial nerve (VII)|Tenses the skin of the neck and pulls down the lower lip
+Superior rectus muscle|Common tendinous ring at the back of the orbit|Top of the eyeball|Oculomotor nerve (III)|Turns the eye upwards
+Inferior rectus muscle|Common tendinous ring at the back of the orbit|Underside of the eyeball|Oculomotor nerve (III)|Turns the eye downwards
+Medial rectus muscle|Common tendinous ring at the back of the orbit|Inner side of the eyeball|Oculomotor nerve (III)|Turns the eye towards the nose
+Lateral rectus muscle|Common tendinous ring at the back of the orbit|Outer side of the eyeball|Abducens nerve (VI)|Turns the eye outwards
+Superior oblique muscle|Sphenoid bone, then through the trochlea pulley|Top outer part of the eyeball|Trochlear nerve (IV)|Turns the eye down and rotates it inwards
+Inferior oblique muscle|Floor of the orbit|Lower outer part of the eyeball|Oculomotor nerve (III)|Turns the eye up and rotates it outwards
+Levator palpebrae superioris|Sphenoid bone at the back of the orbit|Upper eyelid|Oculomotor nerve (III)|Lifts the upper eyelid
+Genioglossus muscle|Inner surface of the chin|Whole length of the tongue|Hypoglossal nerve (XII)|Sticks the tongue out
+Hyoglossus muscle|Hyoid bone|Side of the tongue|Hypoglossal nerve (XII)|Flattens and pulls down the tongue
+Geniohyoid muscle|Inner surface of the chin|Hyoid bone|C1 fibres travelling with the hypoglossal nerve|Pulls the hyoid forwards in swallowing
+Mylohyoid muscle|Inner line of the mandible|Hyoid bone and midline seam|Nerve to mylohyoid (V3)|Forms the floor of the mouth and lifts it in swallowing
+Anterior belly of digastric muscle|Lower border of the chin|Hyoid bone, through the intermediate tendon|Nerve to mylohyoid (V3)|Opens the jaw and lifts the hyoid
+Posterior belly of digastric muscle|Mastoid notch of the temporal bone|Hyoid bone, through the intermediate tendon|Facial nerve (VII)|Lifts the hyoid in swallowing
+Stylohyoid muscle|Styloid process|Hyoid bone|Facial nerve (VII)|Lifts and draws back the hyoid
+Sternohyoid muscle|Manubrium and clavicle|Hyoid bone|Ansa cervicalis|Lowers the hyoid after swallowing
+Sternothyroid muscle|Manubrium|Thyroid cartilage|Ansa cervicalis|Lowers the larynx
+Thyrohyoid muscle|Thyroid cartilage|Hyoid bone|C1 fibres travelling with the hypoglossal nerve|Brings the larynx and hyoid together
+Omohyoid muscle|Upper border of the scapula|Hyoid bone|Ansa cervicalis|Lowers the hyoid
+Sternocleidomastoid muscle|Manubrium and clavicle|Mastoid process behind the ear|Accessory nerve (XI)|Turns the head to the opposite side; both together bend the neck forwards
+Scalenus anterior muscle|Transverse processes of C3 to C6|First rib|Cervical spinal nerves|Bends the neck and lifts the first rib in breathing in
+Scalenus medius muscle|Transverse processes of C2 to C7|First rib|Cervical spinal nerves|Bends the neck sideways and lifts the first rib
+Scalenus posterior muscle|Transverse processes of C5 to C7|Second rib|Cervical spinal nerves|Bends the neck sideways and lifts the second rib
+Longus colli muscle|Front of the cervical and upper thoracic vertebrae|Front of the upper cervical vertebrae|Cervical spinal nerves|Bends the neck forwards and steadies it
+Longus capitis muscle|Transverse processes of C3 to C6|Base of the skull|Cervical spinal nerves|Nods the head forwards
+Superior pharyngeal constrictor|Sphenoid, mandible and side of the tongue|Midline seam at the back of the throat|Vagus nerve (X)|Squeezes food down the upper throat
+Middle pharyngeal constrictor|Hyoid bone|Midline seam at the back of the throat|Vagus nerve (X)|Squeezes food down the throat
+Inferior pharyngeal constrictor|Thyroid and cricoid cartilages|Midline seam at the back of the throat|Vagus nerve (X)|Pushes food into the oesophagus
+Stylopharyngeus muscle|Styloid process|Thyroid cartilage and throat wall|Glossopharyngeal nerve (IX)|Lifts and widens the throat in swallowing
+Posterior crico-arytenoid muscle|Back of the cricoid cartilage|Arytenoid cartilage|Recurrent laryngeal nerve (X)|Opens the vocal folds; the only muscle that does
+Lateral crico-arytenoid muscle|Upper edge of the cricoid cartilage|Arytenoid cartilage|Recurrent laryngeal nerve (X)|Closes the vocal folds
+Descending part of trapezius muscle|Back of the skull and nuchal ligament|Outer third of the clavicle|Accessory nerve (XI)|Lifts the shoulder, as in a shrug
+Transverse part of trapezius muscle|Spines of C7 to T3|Acromion and spine of the scapula|Accessory nerve (XI)|Pulls the shoulder blade towards the spine
+Ascending part of trapezius muscle|Spines of T4 to T12|Spine of the scapula|Accessory nerve (XI)|Pulls the shoulder blade down and rotates it
+Latissimus dorsi muscle|Lower thoracic and lumbar spines, iliac crest|Front of the upper humerus|Thoracodorsal nerve|Pulls the arm down and back, as in climbing or swimming
+Levator scapulae|Transverse processes of C1 to C4|Upper inner corner of the scapula|Dorsal scapular nerve and C3 to C4|Lifts the shoulder blade
+Rhomboid major muscle|Spines of T2 to T5|Inner border of the scapula|Dorsal scapular nerve|Pulls the shoulder blade towards the spine
+Rhomboid minor muscle|Spines of C7 and T1|Inner border of the scapula|Dorsal scapular nerve|Pulls the shoulder blade towards the spine
+Serratus anterior muscle|Upper eight or nine ribs|Inner border of the scapula|Long thoracic nerve|Holds the shoulder blade against the chest and pushes it forwards, as in punching
+Serratus posterior superior muscle|Spines of C7 to T3|Ribs 2 to 5|Upper intercostal nerves|Lifts the upper ribs
+Serratus posterior inferior muscle|Spines of T11 to L2|Ribs 9 to 12|Lower thoracic nerves|Draws the lower ribs down
+Splenius capitis muscle|Nuchal ligament and spines of C7 to T3|Mastoid process and back of the skull|Posterior branches of cervical nerves|Extends the neck and turns the head to the same side
+Splenius colli muscle|Spines of T3 to T6|Transverse processes of C1 to C3|Posterior branches of cervical nerves|Extends and turns the neck
+Iliocostalis lumborum muscle|Sacrum, iliac crest and lumbar spine|Lower ribs|Posterior branches of spinal nerves|Extends the back and bends it sideways
+Iliocostalis thoracis muscle|Lower six ribs|Upper six ribs|Posterior branches of spinal nerves|Extends the back and bends it sideways
+Iliocostalis colli muscle|Upper ribs|Transverse processes of C4 to C6|Posterior branches of spinal nerves|Extends the neck and bends it sideways
+Longissimus thoracis muscle|Sacrum and lumbar vertebrae|Thoracic vertebrae and ribs|Posterior branches of spinal nerves|Keeps the spine upright and extends it
+Longissimus colli muscle|Upper thoracic vertebrae|Transverse processes of C2 to C6|Posterior branches of spinal nerves|Extends the neck
+Longissimus capitis muscle|Upper thoracic and lower cervical vertebrae|Mastoid process|Posterior branches of spinal nerves|Extends and turns the head
+Spinalis thoracis muscle|Spines of T11 to L2|Spines of the upper thoracic vertebrae|Posterior branches of spinal nerves|Extends the spine
+Semispinalis thoracis muscle|Transverse processes of T6 to T10|Spines of C6 to T4|Posterior branches of spinal nerves|Extends and rotates the upper spine
+Semispinalis colli muscle|Transverse processes of T1 to T6|Spines of C2 to C5|Posterior branches of spinal nerves|Extends and rotates the neck
+Multifidus lumborum muscle|Sacrum and lumbar vertebrae|Spines two to four vertebrae above|Posterior branches of spinal nerves|Steadies each lumbar vertebra
+Multifidus thoracis muscle|Transverse processes of thoracic vertebrae|Spines two to four vertebrae above|Posterior branches of spinal nerves|Steadies each thoracic vertebra
+Multifidus colli muscle|Articular processes of C4 to C7|Spines two to four vertebrae above|Posterior branches of spinal nerves|Steadies each cervical vertebra
+Rotatores|Transverse processes|Spine of the vertebra one or two above|Posterior branches of spinal nerves|Fine control and position sense of the spine
+Rectus posterior major capitis muscle|Spine of the axis (C2)|Back of the skull|Suboccipital nerve (C1)|Extends and turns the head
+Rectus posterior minor capitis muscle|Back of the atlas (C1)|Back of the skull|Suboccipital nerve (C1)|Extends the head
+Obliquus superior capitis muscle|Transverse process of the atlas|Back of the skull|Suboccipital nerve (C1)|Tilts the head back
+Obliquus inferior capitis muscle|Spine of the axis (C2)|Transverse process of the atlas|Suboccipital nerve (C1)|Turns the head to the same side
+Rectus anterior capitis muscle|Front of the atlas (C1)|Base of the occipital bone|Spinal nerves C1 and C2|Nods the head forwards
+Rectus lateralis capitis muscle|Transverse process of the atlas (C1)|Occipital bone beside the jugular foramen|Spinal nerves C1 and C2|Tilts the head to the side and steadies it
+Clavicular head of pectoralis major muscle|Inner half of the clavicle|Front of the upper humerus|Lateral and medial pectoral nerves|Lifts the arm forwards and across the chest
+Sternocostal head of pectoralis major muscle|Sternum and upper costal cartilages|Front of the upper humerus|Lateral and medial pectoral nerves|Pulls the arm down and across the chest, as in a push-up
+(Abdominal part of pectoralis major muscle)|Sheath of rectus abdominis|Front of the upper humerus|Lateral and medial pectoral nerves|Pulls the arm down and across the body
+Pectoralis minor muscle|Ribs 3 to 5|Coracoid process of the scapula|Medial pectoral nerve|Pulls the shoulder blade forwards and down
+Subclavius muscle|First rib|Underside of the clavicle|Nerve to subclavius|Steadies the collarbone
+External intercostal muscles|Lower border of each rib|Upper border of the rib below|Intercostal nerves|Lifts the ribs to breathe in
+Internal intercostal muscles|Upper border of each rib|Lower border of the rib above|Intercostal nerves|Lowers the ribs in forced breathing out
+Innermost intercostal muscles|Inner surface of each rib|Inner surface of the next rib|Intercostal nerves|Helps lower the ribs when breathing out
+Transversus thoracis muscle|Back of the lower sternum|Costal cartilages 2 to 6|Intercostal nerves|Draws the ribs down when breathing out
+Diaphragm|Lower ribs, sternum and lumbar vertebrae|Central tendon|Phrenic nerve (C3 to C5)|The main muscle of breathing: it flattens to draw air into the lungs
+External abdominal oblique muscle|Outer surfaces of ribs 5 to 12|Linea alba, pubis and iliac crest|Lower thoracic nerves|Bends and twists the trunk and supports the belly
+Internal abdominal oblique muscle|Thoracolumbar fascia and iliac crest|Lower ribs, linea alba and pubis|Lower thoracic and first lumbar nerves|Bends and twists the trunk and supports the belly
+Transversus abdominis muscle|Lower ribs, thoracolumbar fascia and iliac crest|Linea alba and pubis|Lower thoracic and first lumbar nerves|Acts like a corset, holding in the belly and steadying the spine
+Rectus abdominis muscle|Pubis|Ribs 5 to 7 and xiphoid process|Lower thoracic nerves|Bends the trunk forwards; its segments form the "six-pack"
+Pyramidalis muscle|Pubis|Linea alba|Subcostal nerve (T12)|Tenses the linea alba; absent in some people
+Quadratus lumborum muscle|Iliac crest|Twelfth rib and lumbar transverse processes|T12 to L4 nerves|Bends the trunk sideways and steadies the last rib
+Psoas major|Sides of T12 to L5|Lesser trochanter of the femur|Lumbar nerves L1 to L3|Bends the hip, lifting the thigh or the trunk
+Iliacus muscle|Inner surface of the ilium|Lesser trochanter of the femur|Femoral nerve|Bends the hip with psoas major
+Coccygeus muscle|Ischial spine|Coccyx and sacrum|Sacral nerves S4 and S5|Supports the pelvic floor
+Iliococcygeus muscle|Ischial spine and tendinous arch|Coccyx and midline seam|Pudendal nerve and S4|Supports the pelvic organs
+Pubococcygeus muscle|Pubis|Coccyx|Pudendal nerve and S4|Supports the pelvic organs and helps continence
+Pubo-analis muscle|Pubis|Wall of the anal canal|Pudendal nerve and S4|Helps control the anal canal
+External anal sphincter|Coccyx and skin behind the anus|Perineal body|Pudendal nerve|Keeps the anus closed under voluntary control
+Clavicular part of deltoid muscle|Outer third of the clavicle|Deltoid tuberosity of the humerus|Axillary nerve|Lifts the arm forwards
+Acromial part of deltoid muscle|Acromion|Deltoid tuberosity of the humerus|Axillary nerve|Lifts the arm out to the side
+Scapular spinal part of deltoid muscle|Spine of the scapula|Deltoid tuberosity of the humerus|Axillary nerve|Pulls the arm backwards
+Supraspinatus muscle|Hollow above the spine of the scapula|Greater tubercle of the humerus|Suprascapular nerve|Starts lifting the arm sideways; part of the rotator cuff
+Infraspinatus muscle|Hollow below the spine of the scapula|Greater tubercle of the humerus|Suprascapular nerve|Turns the arm outwards; part of the rotator cuff
+Teres minor muscle|Outer border of the scapula|Greater tubercle of the humerus|Axillary nerve|Turns the arm outwards; part of the rotator cuff
+Subscapularis muscle|Front surface of the scapula|Lesser tubercle of the humerus|Subscapular nerves|Turns the arm inwards; part of the rotator cuff
+Teres major muscle|Lower corner of the scapula|Front of the upper humerus|Lower subscapular nerve|Pulls the arm in and turns it inwards
+Coracobrachialis muscle|Coracoid process|Middle of the humerus|Musculocutaneous nerve|Lifts the arm forwards and pulls it in
+Long head of biceps brachii|Top of the shoulder socket|Tuberosity of the radius|Musculocutaneous nerve|Bends the elbow and turns the palm up
+Short head of biceps brachii|Coracoid process|Tuberosity of the radius|Musculocutaneous nerve|Bends the elbow and turns the palm up
+Brachialis muscle|Front of the lower humerus|Tuberosity of the ulna|Musculocutaneous nerve|The strongest elbow bender
+Long head of triceps brachii|Scapula, just below the shoulder socket|Olecranon of the ulna|Radial nerve|Straightens the elbow and pulls the arm back
+Lateral head of triceps brachii|Back of the upper humerus|Olecranon of the ulna|Radial nerve|Straightens the elbow
+Medial head of triceps brachii|Back of the lower humerus|Olecranon of the ulna|Radial nerve|Straightens the elbow
+Anconeus muscle|Lateral epicondyle of the humerus|Olecranon of the ulna|Radial nerve|Helps straighten the elbow
+Brachioradialis muscle|Outer ridge of the lower humerus|Lower end of the radius|Radial nerve|Bends the elbow with the thumb up
+Superficial head of pronator teres|Medial epicondyle of the humerus|Middle of the radius|Median nerve|Turns the palm down
+Deep head of pronator teres|Coronoid process of the ulna|Middle of the radius|Median nerve|Turns the palm down
+Pronator quadratus|Lower front of the ulna|Lower front of the radius|Anterior interosseous nerve|Turns the palm down
+Supinator|Lateral epicondyle and upper ulna|Upper radius|Deep branch of the radial nerve|Turns the palm up
+Flexor carpi radialis|Medial epicondyle of the humerus|Base of the second metacarpal|Median nerve|Bends the wrist towards the thumb side
+Palmaris longus muscle|Medial epicondyle of the humerus|Palmar aponeurosis|Median nerve|Weakly bends the wrist; missing in about one person in seven
+Humeral head of flexor carpi ulnaris|Medial epicondyle of the humerus|Pisiform and fifth metacarpal|Ulnar nerve|Bends the wrist towards the little-finger side
+Ulnar head of flexor carpi ulnaris|Olecranon and back of the ulna|Pisiform and fifth metacarpal|Ulnar nerve|Bends the wrist towards the little-finger side
+Humero-ulnar head of flexor digitorum superficialis|Medial epicondyle and ulna|Middle phalanges of the fingers|Median nerve|Bends the middle joints of the fingers
+Radial head of flexor digitorum superficialis|Front of the radius|Middle phalanges of the fingers|Median nerve|Bends the middle joints of the fingers
+Flexor digitorum profundus|Front of the ulna|Fingertip bones|Anterior interosseous and ulnar nerves|Bends the fingertips
+Flexor pollicis longus|Front of the radius|Tip bone of the thumb|Anterior interosseous nerve|Bends the tip of the thumb
+Extensor carpi radialis longus|Outer ridge of the lower humerus|Base of the second metacarpal|Radial nerve|Bends the wrist back and towards the thumb
+Extensor carpi radialis brevis|Lateral epicondyle of the humerus|Base of the third metacarpal|Radial nerve (deep branch)|Bends the wrist back; its tendon is the one sore in tennis elbow
+Extensor digitorum|Lateral epicondyle of the humerus|Backs of the four fingers|Posterior interosseous nerve|Straightens the fingers
+Extensor digiti minimi|Lateral epicondyle of the humerus|Back of the little finger|Posterior interosseous nerve|Straightens the little finger
+Humeral head of extensor carpi ulnaris|Lateral epicondyle of the humerus|Base of the fifth metacarpal|Posterior interosseous nerve|Bends the wrist back and towards the little finger
+Ulnar head of extensor carpi ulnaris|Back of the ulna|Base of the fifth metacarpal|Posterior interosseous nerve|Bends the wrist back and towards the little finger
+Extensor indicis|Back of the lower ulna|Back of the index finger|Posterior interosseous nerve|Straightens the index finger on its own, for pointing
+Extensor pollicis longus|Back of the ulna|Tip bone of the thumb|Posterior interosseous nerve|Straightens the tip of the thumb
+Extensor pollicis brevis|Back of the radius|First bone of the thumb|Posterior interosseous nerve|Straightens the base of the thumb
+Abductor pollicis longus|Back of the radius and ulna|Base of the first metacarpal|Posterior interosseous nerve|Moves the thumb away from the hand
+Abductor pollicis brevis|Scaphoid, trapezium and flexor retinaculum|First bone of the thumb|Median nerve|Lifts the thumb away from the palm
+Opponens pollicis muscle|Trapezium and flexor retinaculum|First metacarpal|Median nerve|Brings the thumb across to meet the fingers
+Superficial head of flexor pollicis brevis|Flexor retinaculum and trapezium|First bone of the thumb|Median nerve|Bends the base of the thumb
+Deep head of flexor pollicis brevis|Trapezoid and capitate|First bone of the thumb|Ulnar nerve (deep branch)|Bends the base of the thumb
+Oblique head of adductor pollicis|Capitate and second and third metacarpals|First bone of the thumb|Ulnar nerve (deep branch)|Pulls the thumb to the palm for pinching
+Transverse head of adductor pollicis|Third metacarpal|First bone of the thumb|Ulnar nerve (deep branch)|Pulls the thumb to the palm for pinching
+Abductor digiti minimi of hand|Pisiform|Base of the little finger|Ulnar nerve (deep branch)|Spreads the little finger away
+Flexor digiti minimi of hand|Hook of the hamate|Base of the little finger|Ulnar nerve (deep branch)|Bends the base of the little finger
+Opponens digiti minimi muscle of hand|Hook of the hamate|Fifth metacarpal|Ulnar nerve (deep branch)|Cups the palm, bringing the little finger to the thumb
+Lumbrical muscles of hand|Tendons of flexor digitorum profundus|Extensor hoods of the fingers|Median and ulnar nerves|Bends the knuckles while straightening the fingers
+Dorsal interossei muscles of hand|Sides of the metacarpals|Bases of the fingers|Ulnar nerve (deep branch)|Spreads the fingers apart
+Palmar interossei muscles|Metacarpals 2, 4 and 5|Bases of the fingers|Ulnar nerve (deep branch)|Brings the fingers together
+Gluteus maximus muscle|Back of the ilium, sacrum and coccyx|Iliotibial tract and back of the femur|Inferior gluteal nerve|Straightens the hip, for standing up, climbing and running
+Gluteus medius muscle|Outer surface of the ilium|Greater trochanter of the femur|Superior gluteal nerve|Keeps the pelvis level while standing on one leg
+Gluteus minimus muscle|Outer surface of the ilium|Greater trochanter of the femur|Superior gluteal nerve|Keeps the pelvis level and turns the thigh inwards
+Tensor fasciae latae|Front of the iliac crest|Iliotibial tract|Superior gluteal nerve|Bends the hip and steadies the knee
+Piriformis muscle|Front of the sacrum|Greater trochanter of the femur|Nerve to piriformis (S1 to S2)|Turns the thigh outwards; the sciatic nerve passes just below it
+Superior gemellus muscle|Ischial spine|Greater trochanter of the femur|Nerve to obturator internus|Turns the thigh outwards
+Inferior gemellus muscle|Ischial tuberosity|Greater trochanter of the femur|Nerve to quadratus femoris|Turns the thigh outwards
+Obturator internus|Inner surface of the obturator membrane|Greater trochanter of the femur|Nerve to obturator internus|Turns the thigh outwards
+Obturator externus|Outer surface of the obturator membrane|Trochanteric fossa of the femur|Obturator nerve|Turns the thigh outwards
+Quadratus femoris muscle|Ischial tuberosity|Back of the upper femur|Nerve to quadratus femoris|Turns the thigh outwards
+Sartorius muscle|Front point of the iliac crest|Inner side of the upper tibia|Femoral nerve|Bends the hip and knee to cross the legs; the longest muscle in the body
+Rectus femoris muscle|Front of the ilium|Patella, then the tibia through the patellar ligament|Femoral nerve|Straightens the knee and bends the hip
+Vastus lateralis muscle|Outer side of the femur|Patella, then the tibia through the patellar ligament|Femoral nerve|Straightens the knee
+Vastus medialis muscle|Inner side of the femur|Patella, then the tibia through the patellar ligament|Femoral nerve|Straightens the knee and steadies the kneecap
+Vastus intermedius muscle|Front of the femur|Patella, then the tibia through the patellar ligament|Femoral nerve|Straightens the knee
+Pectineus muscle|Upper pubis|Back of the upper femur|Femoral nerve|Bends the hip and pulls the thigh in
+Adductor longus|Body of the pubis|Middle of the femur|Obturator nerve|Pulls the thigh inwards; often strained in sport
+Adductor brevis|Lower pubis|Upper femur|Obturator nerve|Pulls the thigh inwards
+Adductor magnus|Pubis and ischium|Length of the femur|Obturator and tibial nerves|Pulls the thigh inwards and straightens the hip
+(Adductor minimus)|Lower pubis|Upper femur|Obturator nerve|Pulls the thigh inwards and turns it outwards
+Gracilis muscle|Lower pubis|Inner side of the upper tibia|Obturator nerve|Pulls the thigh inwards and bends the knee
+Long head of biceps femoris|Ischial tuberosity|Head of the fibula|Tibial part of the sciatic nerve|Bends the knee and straightens the hip; one of the hamstrings
+Short head of biceps femoris|Back of the femur|Head of the fibula|Common fibular part of the sciatic nerve|Bends the knee
+Semitendinosus muscle|Ischial tuberosity|Inner side of the upper tibia|Tibial part of the sciatic nerve|Bends the knee and straightens the hip; one of the hamstrings
+Semimembranosus muscle|Ischial tuberosity|Back of the medial tibial condyle|Tibial part of the sciatic nerve|Bends the knee and straightens the hip; one of the hamstrings
+Popliteus muscle|Outer side of the lower femur|Back of the upper tibia|Tibial nerve|Unlocks the straight knee so that it can bend
+Plantaris muscle|Just above the lateral femoral condyle|Heel bone|Tibial nerve|Weakly helps the calf; its tendon is often used for grafts
+Medial head of gastrocnemius|Back of the medial femoral condyle|Heel bone through the Achilles tendon|Tibial nerve|Points the foot down, for walking and jumping
+Lateral head of gastrocnemius|Back of the lateral femoral condyle|Heel bone through the Achilles tendon|Tibial nerve|Points the foot down, for walking and jumping
+Soleus muscle|Back of the upper fibula and tibia|Heel bone through the Achilles tendon|Tibial nerve|Points the foot down, pumps blood back up the leg and keeps you standing
+Tibialis anterior muscle|Outer side of the tibia|Inner side of the midfoot|Deep fibular nerve|Lifts the foot at the ankle; weakness causes foot drop
+Extensor hallucis longus|Middle of the fibula|Tip bone of the big toe|Deep fibular nerve|Lifts the big toe
+Extensor digitorum longus|Upper tibia and fibula|Four smaller toes|Deep fibular nerve|Lifts the toes and the foot
+Fibularis tertius muscle|Lower fibula|Base of the fifth metatarsal|Deep fibular nerve|Lifts the outer side of the foot
+Fibularis longus muscle|Upper fibula|Underside of the first metatarsal and medial cuneiform|Superficial fibular nerve|Turns the sole outwards and supports the arch
+Fibularis brevis muscle|Lower fibula|Base of the fifth metatarsal|Superficial fibular nerve|Turns the sole outwards
+Tibialis posterior muscle|Back of the tibia and fibula|Navicular and nearby foot bones|Tibial nerve|Holds up the arch and turns the sole inwards
+Flexor digitorum longus|Back of the tibia|Tip bones of the four smaller toes|Tibial nerve|Curls the toes
+Flexor hallucis longus|Back of the fibula|Tip bone of the big toe|Tibial nerve|Curls the big toe and pushes off when walking
+Extensor digitorum brevis|Top of the heel bone|Toes 2 to 4|Deep fibular nerve|Lifts the middle toes
+Extensor hallucis brevis|Top of the heel bone|Base of the big toe|Deep fibular nerve|Lifts the big toe
+Abductor hallucis|Heel bone|Base of the big toe|Medial plantar nerve|Moves the big toe away from the others and supports the arch
+Flexor digitorum brevis|Heel bone|Middle bones of toes 2 to 5|Medial plantar nerve|Curls the smaller toes
+Abductor digiti minimi of foot|Heel bone|Base of the little toe|Lateral plantar nerve|Moves the little toe outwards
+Quadratus plantae muscle|Heel bone|Tendon of flexor digitorum longus|Lateral plantar nerve|Straightens the pull of the long toe flexor
+Lumbrical muscles of foot|Tendons of flexor digitorum longus|Bases of toes 2 to 5|Medial and lateral plantar nerves|Bends the base of the toes while keeping them straight
+Medial head of flexor hallucis brevis|Cuboid and cuneiform bones|Base of the big toe|Medial plantar nerve|Bends the base of the big toe
+Lateral head of flexor hallucis brevis|Cuboid and cuneiform bones|Base of the big toe|Medial plantar nerve|Bends the base of the big toe
+Oblique head of adductor hallucis|Metatarsals 2 to 4|Base of the big toe|Lateral plantar nerve|Pulls the big toe towards the others
+Transverse head of adductor hallucis|Ligaments at the base of toes 3 to 5|Base of the big toe|Lateral plantar nerve|Supports the front arch of the foot
+Flexor digiti minimi of foot|Base of the fifth metatarsal|Base of the little toe|Lateral plantar nerve|Bends the little toe
+Dorsal interossei muscles of foot|Sides of the metatarsals|Bases of toes 2 to 4|Lateral plantar nerve|Spreads the toes
+Plantar interossei muscles|Metatarsals 3 to 5|Bases of toes 3 to 5|Lateral plantar nerve|Brings the toes together
+Palatopharyngeus muscle|Soft palate|Thyroid cartilage and throat wall|Vagus nerve (X)|Lifts the throat in swallowing and closes off the nose
+Temporoparietalis muscle|Fascia above the ear|Epicranial aponeurosis|Facial nerve (VII)|Lifts the ear slightly and tenses the scalp
+Depressor septi nasi|Maxilla above the front teeth|Nasal septum|Facial nerve (VII)|Pulls the tip of the nose down
+Straight part of cricothyroid muscle|Front of the cricoid cartilage|Lower edge of the thyroid cartilage|External laryngeal nerve (X)|Stretches the vocal folds to raise the pitch of the voice
+Oblique part of cricothyroid muscle|Front of the cricoid cartilage|Lower horn of the thyroid cartilage|External laryngeal nerve (X)|Stretches the vocal folds to raise the pitch of the voice
+External part of thyro-arytenoid muscle|Inner surface of the thyroid cartilage|Arytenoid cartilage|Recurrent laryngeal nerve (X)|Shortens and relaxes the vocal folds to lower the pitch
+Thyro-epiglottic part of thyro-arytenoid muscle|Inner surface of the thyroid cartilage|Edge of the epiglottis|Recurrent laryngeal nerve (X)|Widens the inlet of the voice box
+Transverse arytenoid muscle|Back of one arytenoid cartilage|Back of the other arytenoid cartilage|Recurrent laryngeal nerve (X)|Draws the arytenoid cartilages together to close the vocal folds
+Ary-epiglottic part of oblique arytenoid muscle|Top of the arytenoid cartilage|Edge of the epiglottis|Recurrent laryngeal nerve (X)|Narrows the inlet of the voice box in swallowing
+Spinalis capitis muscle|Spines of the lower neck and upper chest vertebrae|Back of the skull|Posterior branches of spinal nerves|Extends the head
+Spinalis colli muscle|Spines of the lower neck vertebrae|Spine of the axis (C2)|Posterior branches of spinal nerves|Extends the neck
+Interspinales colli muscles|Spine of one neck vertebra|Spine of the next|Posterior branches of spinal nerves|Steadies and extends the neck
+Interspinales thoracis muscles|Spine of one chest vertebra|Spine of the next|Posterior branches of spinal nerves|Steadies and extends the spine
+Interspinales lumborum muscles|Spine of one lumbar vertebra|Spine of the next|Posterior branches of spinal nerves|Steadies and extends the lower back
+Dorsal parts of lateral intertransversarii lumborum muscles|Transverse process of one lumbar vertebra|Transverse process of the next|Anterior branches of lumbar nerves|Steadies the lower back and bends it sideways
+Ventral parts of lateral intertransversarii lumborum muscles|Transverse process of one lumbar vertebra|Transverse process of the next|Anterior branches of lumbar nerves|Steadies the lower back and bends it sideways
+Levatores breves costarum|Transverse processes of C7 to T11|The rib below|Posterior branches of spinal nerves|Lifts the ribs
+Levatores longi costarum|Transverse processes of the lower chest vertebrae|The second rib below|Posterior branches of spinal nerves|Lifts the ribs
+(Opponens digiti minimi muscle of foot)|Base of the fifth metatarsal|Side of the fifth metatarsal|Lateral plantar nerve|Draws the fifth metatarsal down; not present in everyone
